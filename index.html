@@ -2,353 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Craylo — Software for distributors and wholesalers</title>
-<meta name="description" content="Craylo connects to QuickBooks and gives distributors and wholesalers one place for collections, delivery routes, warehouse receiving and AI reports. Built inside a working food distributor.">
+<title>Craylo — Better systems. Better business.</title>
+<meta name="description" content="Craylo builds software for distributors and wholesalers: collections, delivery routes, warehouse receiving, AI reports and supplier intelligence, connected to QuickBooks. Explore Craylo Collect, Routes, Count and Izde.">
 <meta name="theme-color" content="#0d1d37"><link rel="canonical" href="https://craylo.app/">
-<meta property="og:title" content="Craylo — Software for distributors and wholesalers"><meta property="og:description" content="Collections, delivery routes, warehouse receiving and AI reports, connected to QuickBooks."><meta property="og:type" content="website"><meta property="og:url" content="https://craylo.app/">
+<meta property="og:title" content="Craylo — Better systems. Better business."><meta property="og:description" content="Focused software for the way businesses work."><meta property="og:type" content="website"><meta property="og:url" content="https://craylo.app/">
 <style>
-:root{--navy:#0d1d37;--navy2:#132a4d;--blue:#2463eb;--muted:#5b6980;--line:#e0e7f0;--soft:#f5f8fc;--green:#1d7a4e;--amber:#b7791f}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--navy);background:#fff;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #6192ff;outline-offset:4px;border-radius:6px}img{max-width:100%;height:auto;display:block}
-.wrap{max-width:1220px;margin:0 auto;padding:0 32px}
-h1,h2,h3,p{margin:0}p{color:var(--muted)}
-h1{font-size:clamp(42px,5.4vw,72px);font-weight:780;line-height:1.03;letter-spacing:-.055em;margin:20px 0 22px}h1 em{font-style:normal;color:var(--blue)}
-h2{font-size:clamp(30px,3.7vw,48px);font-weight:740;line-height:1.1;letter-spacing:-.045em;margin:12px 0 14px}
-h3{font-size:24px;letter-spacing:-.035em;line-height:1.2}
-.eyebrow{font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue);font-weight:750;display:inline-flex;align-items:center;gap:8px}
-.eyebrow:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%;box-shadow:0 0 0 4px #2463eb18}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:#fff;font-weight:650;font-size:15px;border:1px solid var(--navy);border-radius:9px;padding:13px 20px;transition:transform .16s,background .16s;white-space:nowrap}
-.btn:hover{background:#1a355c;transform:translateY(-1px)}.btn.blue{background:var(--blue);border-color:var(--blue)}.btn.blue:hover{background:#1b4fc4}
-.btn.ghost{background:#fff;color:var(--navy);border-color:#cad7e8}.btn.ghost:hover{background:#edf3ff}
-.btn svg{width:17px;height:17px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-/* header */
-.head{position:sticky;top:0;z-index:20;background:#ffffffeb;backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-size:31px;letter-spacing:-2px;line-height:1;font-weight:800}.brand span{color:var(--blue)}
-.nav nav{display:flex;gap:26px}.nav nav a{font-size:14px;color:#43516a;font-weight:560}.nav nav a:hover{color:var(--blue)}
-.signin{font-size:14px;font-weight:600;color:#43516a}.signin:hover{color:var(--blue)}
-.nav .btn{padding:10px 15px;font-size:14px}
-/* hero */
-.hero{background:radial-gradient(ellipse at 78% 40%,#dfe9ff 0%,#eef4ff 38%,#fafcff 70%,#fff 100%);border-bottom:1px solid var(--line);overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
-.lead{font-size:19px;max-width:560px;margin-bottom:28px}
-.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:13px;color:#4f5f78}
-.trust span{display:inline-flex;align-items:center;gap:7px}.trust svg{width:16px;height:16px;color:var(--green)}
-.stage{position:relative;height:560px}
-.phone{position:absolute;left:50%;top:0;width:262px;transform:translateX(-50%);filter:drop-shadow(0 30px 50px #0d1d3735)}
-.float{position:absolute;background:#fff;border:1px solid #d8e3f4;border-radius:14px;box-shadow:0 18px 44px #1c3a7024;padding:14px 16px;font-size:13px;animation:float 6s ease-in-out infinite}
-.float small{display:block;color:#6b7a91;font-size:11px;letter-spacing:.4px;text-transform:uppercase;font-weight:650}
-.float b{display:block;font-size:15px;letter-spacing:-.3px;margin-top:2px}
-.f-eta{left:0;top:70px;width:230px;animation-delay:-2s}.f-eta strong{display:block;color:var(--blue);font-size:21px;letter-spacing:-.6px;margin:4px 0 2px}.f-eta p{font-size:12px;margin:0}
-.f-agent{right:0;top:250px;width:236px;animation-delay:-4s}.f-agent p{font-size:12px;margin:6px 0 0;color:#43516a}
-.f-count{left:16px;bottom:40px;width:206px;animation-delay:-1s}
-.bar{height:7px;border-radius:5px;background:#e5edf9;overflow:hidden;margin-top:8px}.bar i{display:block;width:75%;height:100%;background:var(--blue)}
-.tag{display:inline-block;font-size:11px;font-weight:650;padding:2px 8px;border-radius:20px;background:#e6f4ec;color:var(--green)}
-.tag.amber{background:#fdf2dc;color:#8a5a12}.tag.blue{background:#e8efff;color:var(--blue)}
-/* strip */
-.strip{border-bottom:1px solid var(--line);background:#fff}
-.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
-.strip div{display:flex;gap:12px;align-items:flex-start}.strip svg{flex:none;width:22px;height:22px;color:var(--blue);margin-top:2px}
-.strip b{display:block;font-size:15px;letter-spacing:-.2px}.strip span{font-size:13px;color:var(--muted)}
-/* sections */
-.section{padding-top:92px;padding-bottom:92px;scroll-margin-top:70px}
-.intro{max-width:760px;margin-bottom:44px}.intro p{font-size:18px}
-.center{text-align:center;margin-left:auto;margin-right:auto}
-/* problems */
-.pains{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.pain{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff}
-.pain .was{font-size:14px;color:#8a95a8;text-decoration:line-through;text-decoration-color:#d9502f80}
-.pain .now{font-size:16px;font-weight:650;margin-top:10px;letter-spacing:-.2px;color:var(--navy)}
-.pain .app{font-size:12px;color:var(--blue);font-weight:700;margin-top:12px;display:block}
-/* product rows */
-.prod{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
-.prod:first-of-type{border-top:0}
-.prod.flip .p-copy{order:2}
-.p-label{display:flex;align-items:center;gap:12px;margin-bottom:14px}
-.p-icon{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;background:#eaf1ff;color:var(--blue);flex:none}.p-icon svg{width:24px;height:24px}
-.p-label small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.8px;font-weight:700;color:#6a778a}
-.p-copy>p{font-size:17px;margin:14px 0 20px}
-.list{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
-.list li{display:flex;gap:10px;font-size:15px;color:#33425b}.list svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--blue)}
-.textlink{display:inline-flex;align-items:center;gap:7px;color:var(--blue);font-weight:650;font-size:15px}.textlink:hover{text-decoration:underline}.textlink svg{width:16px;height:16px}
-.p-visual{position:relative;border-radius:18px;background:linear-gradient(140deg,#edf3ff,#dbe6fb);padding:34px;min-height:380px;display:grid;place-items:center;overflow:hidden}
-.p-visual.green{background:linear-gradient(140deg,#eaf5ee,#d6eadc)}
-.shot{border-radius:12px;border:1px solid #cfdbee;box-shadow:0 22px 48px #12325e22;background:#fff}
-.collect-vis{display:flex;gap:22px;align-items:center;justify-content:center}
-.collect-vis .ph{width:210px;filter:drop-shadow(0 22px 34px #0d1d3730)}
-.cards{display:grid;gap:12px;width:230px}
-.mini{background:#fff;border:1px solid #d8e3f4;border-radius:12px;padding:13px 14px;box-shadow:0 12px 26px #12325e14;font-size:13px}
-.mini small{display:block;color:#6b7a91;font-size:11px}.mini b{font-size:14px;letter-spacing:-.2px}
-.routes-vis .shot{width:100%}
-.routes-vis .mini{position:absolute;right:22px;bottom:22px;width:250px}
-.routes-vis .mini strong{display:block;color:var(--blue);font-size:19px;letter-spacing:-.5px;margin:3px 0}
-.count-card{width:100%;max-width:380px;background:#fff;border:1px solid #d3e4d9;border-radius:14px;padding:20px;box-shadow:0 20px 44px #12325e1c;font-size:14px}
-.count-card .row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #edf1f6}
-.count-card .row:first-of-type{border-top:0}
-.count-card .bar i{background:var(--green)}
-.connect-vis{width:100%;max-width:420px;display:grid;gap:10px}
-.hub{background:var(--navy);color:#fff;border-radius:14px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 20px 40px #0d1d3730}
-.hub small{color:#b8c9e6;display:block;font-size:12px}.hub b{font-size:17px}
-.apps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.apps .mini{display:flex;justify-content:space-between;align-items:center}
-/* agents */
-.dark{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.dark .eyebrow{color:#a9c4ff}.dark h2{color:#fff}.dark p{color:#c0cee1}
-.agents{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.dark .list li{color:#dbe5f3}.dark .list svg{color:#8fb2ff}
-.agent-names{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
-.agent-names span{font-size:13px;border:1px solid #ffffff30;background:#ffffff0c;border-radius:30px;padding:6px 12px;color:#e2eaf7}
-.agents .shot{border-color:#ffffff30;box-shadow:0 30px 60px #00000055}
-.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;background:#ffffff18;color:#cfe0ff;border-radius:20px;padding:4px 10px;margin-left:10px;vertical-align:middle}
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
-.step{border-top:2px solid #b8cdf5;padding-top:20px}
-.step span{font-size:12px;font-weight:750;letter-spacing:1px;color:var(--blue)}
-.step h3{font-size:21px;margin:10px 0 8px}.step p{font-size:15px}
-/* trust */
-.soft{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.tcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
-.tcard svg{width:24px;height:24px;color:var(--blue)}.tcard b{display:block;margin:12px 0 6px;font-size:16px;letter-spacing:-.2px}.tcard p{font-size:14px}
-/* story + cta */
-.story{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.quote{font-size:clamp(22px,2.4vw,30px);line-height:1.3;letter-spacing:-.03em;color:var(--navy);font-weight:650}
-.more{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:26px}
-.more .p-icon{background:#e4f1e7;color:var(--green)}.more p{font-size:14px}.more b{color:var(--navy)}
-.cta{background:linear-gradient(135deg,#0d1d37,#1b3a6b);color:#fff;border-radius:22px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px}
-.cta h2{color:#fff;margin:0 0 8px}.cta p{color:#c6d4ea;font-size:17px;max-width:560px}
-.cta .btn.ghost{background:transparent;color:#fff;border-color:#ffffff50}.cta .btn.ghost:hover{background:#ffffff14}
-.foot{border-top:1px solid var(--line);padding:30px 0;color:#66748a;font-size:13px}
-.foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.foot .brand{font-size:24px;color:var(--navy)}.foot-links{display:flex;gap:18px;flex-wrap:wrap}.foot-links a:hover{text-decoration:underline;color:var(--blue)}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@media(max-width:1060px){.wrap{padding-left:24px;padding-right:24px}.hero-grid{gap:20px}.f-eta{left:-10px}.f-agent{right:-10px}.prod{gap:36px}.pains,.trustgrid{grid-template-columns:repeat(2,1fr)}.strip .wrap{grid-template-columns:repeat(2,1fr)}.collect-vis .cards{display:none}}
-@media(max-width:860px){.nav nav{display:none}.hero-grid{grid-template-columns:1fr;padding-top:44px;padding-bottom:30px}.copy{text-align:center}.lead{margin-left:auto;margin-right:auto}.copy .actions,.trust{justify-content:center}.stage{max-width:520px;width:100%;margin:0 auto;height:520px}
-.prod,.agents,.story{grid-template-columns:1fr}.prod.flip .p-copy{order:0}.p-visual{min-height:300px}.steps{grid-template-columns:1fr}.section{padding-top:62px;padding-bottom:62px}.cta{flex-direction:column;align-items:flex-start;padding:38px}}
-@media(max-width:560px){.wrap{padding-left:18px;padding-right:18px}.brand{font-size:27px}.signin{display:none}.nav .btn{padding:9px 12px;font-size:13px}
-h1{font-size:44px;letter-spacing:-2.4px}.lead{font-size:17px}.stage{height:470px}.phone{width:220px}.float{padding:10px 12px}.f-eta{width:178px;top:40px;left:0}.f-eta strong{font-size:17px}.f-agent{width:176px;top:220px;right:0}.f-count{width:170px;left:0;bottom:20px}
-.pains,.trustgrid,.strip .wrap{grid-template-columns:1fr}.p-visual{padding:18px}.routes-vis .mini{position:static;width:100%;margin-top:14px}.routes-vis{display:block}.apps{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+:root{--navy:#0d1d37;--blue:#2463eb;--muted:#5b6980;--line:#e0e7f0;--soft:#f5f8fc;--green:#216b49}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--navy);background:white;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #6192ff;outline-offset:5px;border-radius:5px}button{font:inherit}.wrap{max-width:1260px;margin:0 auto;padding:0 36px}.head{border-bottom:1px solid var(--line);background:#fff}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:33px;letter-spacing:-2.1px;line-height:1;font-weight:800;display:inline-block}.brand span{color:var(--blue)}.nav nav{display:flex;gap:28px;align-items:center}.nav nav a,.signin{font-size:14px;color:#43516a;font-weight:550}.nav nav a:hover,.signin:hover{color:var(--blue)}.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--navy);color:white;font-weight:650;font-size:14px;border:1px solid var(--navy);border-radius:8px;padding:13px 19px;transition:transform .18s,background .18s;white-space:nowrap}.btn:hover{background:#1a355c;transform:translateY(-1px)}.btn.blue{background:var(--blue);border-color:var(--blue)}.btn.blue:hover{background:#1b4fc4}.btn.outline{background:white;color:var(--navy);border-color:#cad7e8}.btn.outline:hover{background:#edf3ff}.btn svg,.textlink svg{width:17px;height:17px}.eyebrow{font-size:11px;letter-spacing:1.65px;text-transform:uppercase;color:var(--blue);font-weight:750;display:inline-flex;align-items:center;gap:8px}.eyebrow:before{content:"";width:7px;height:7px;background:var(--blue);border-radius:50%;box-shadow:0 0 0 4px #2463eb13}h1,h2,h3,p{margin:0}h1{font-size:clamp(46px,5.7vw,79px);font-weight:760;line-height:1.02;letter-spacing:-.065em;margin:21px 0}h1 em{color:var(--blue);font-style:normal}h2{font-size:clamp(32px,4vw,52px);font-weight:720;line-height:1.12;letter-spacing:-.047em;margin:13px 0 14px}h3{font-size:22px;letter-spacing:-.035em;line-height:1.25}p{color:var(--muted);line-height:1.65}.hero{background:radial-gradient(ellipse at 81% 48%,#e1ebff 0%,#f0f5ff 35%,#fafcff 68%,#fff 100%);overflow:hidden;border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:42px;align-items:center;min-height:620px;padding-top:46px;padding-bottom:46px}.copy{position:relative;z-index:2}.copy>p{max-width:520px;font-size:18px;margin-bottom:27px}.hero-note{font-size:12px;color:#65758e;margin-top:17px;display:flex;align-items:center;gap:8px}.hero-note svg{width:18px;height:18px;color:var(--blue)}.network{position:relative;min-width:0;width:100%;aspect-ratio:1.13;isolation:isolate}.orbital{position:absolute;inset:9% 3%;border:1px solid #abc2ec75;border-radius:50%;transform:rotate(-17deg);z-index:-1}.orbital.second{inset:18% -1%;transform:rotate(29deg);border-style:dashed}.network-grid{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:-1}.flow{stroke-dasharray:4 11;animation:travel 7s linear infinite;stroke-linecap:round}.flow.f2{animation-delay:-2s}.flow.f3{animation-delay:-4s}.flow.f4{animation-delay:-5s}.core{position:absolute;top:50%;left:50%;width:31%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-content:center;text-align:center;border-radius:27%;background:linear-gradient(145deg,#284a82,#102543 60%,#0b1c36);color:white;box-shadow:0 26px 55px #10254330,inset 0 1px 2px #ffffff60,inset 0 -8px 0 #07152b70;border:1px solid #ffffff60}.core:before{content:"";position:absolute;inset:8px;border:1px solid #ffffff17;border-radius:23%;pointer-events:none}.core .brand{font-size:clamp(28px,3.5vw,47px);color:white}.core small{font-size:10px;color:#c5d6f6;letter-spacing:.6px;margin-top:7px}.node{position:absolute;display:flex;align-items:center;gap:11px;background:#fff;border:1px solid #d8e3f4;border-radius:15px;box-shadow:0 16px 42px #1c3a7020,inset 0 1px 0 #fff;padding:14px 16px;min-width:0;animation:float 6s ease-in-out infinite}.node:hover{border-color:#8aaee9}.node-collect{top:13%;right:0;animation-delay:-3s}.node-izde{bottom:12%;right:0;animation-delay:-4s}.node-routes{top:13%;left:0;animation-delay:-1s}.node-count{bottom:12%;left:0;animation-delay:-2s}.node div{display:flex;flex-direction:column}.node b{font-size:15px;white-space:nowrap;letter-spacing:-.35px}.node small{font-size:10px;white-space:nowrap;color:#66748b}.node-icon,.product-icon{width:43px;height:43px;flex:none;display:grid;place-items:center;background:#eaf1ff;color:#2463eb;border-radius:11px}.node-icon svg,.product-icon svg{width:25px;height:25px}.node-collect .node-icon,.collect .product-icon{background:#0e2240;color:#9dbbff}.node-izde .node-icon,.izde .product-icon{background:#e4f1e7;color:var(--green)}.network-caption{position:absolute;bottom:0;left:0;right:0;text-align:center;color:#6c7c94;font-size:11px}.section{padding-top:82px;padding-bottom:82px;scroll-margin-top:18px}.intro{max-width:790px;margin-bottom:32px}.intro>p{max-width:690px;font-size:17px}.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.product{border:1px solid var(--line);border-radius:16px;background:white;overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:box-shadow .2s,transform .2s}.product:hover{box-shadow:0 16px 45px #19365e14;transform:translateY(-3px)}.product-visual{height:178px;background:linear-gradient(135deg,#edf3ff,#dce8ff);display:grid;place-items:center;padding:20px;overflow:hidden}.collect .product-visual{background:linear-gradient(135deg,#eaf0fb,#d7e3f9)}.izde .product-visual{background:linear-gradient(135deg,#eaf4e9,#d8eada)}.mini{width:100%;max-width:270px;padding:13px;background:white;border:1px solid #d8e3f4;border-radius:10px;box-shadow:0 12px 24px #12325e14;font-size:10px;transform:rotate(-2deg)}.mini-title{font-weight:650;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.mini-title span{font-size:9px;color:#748198;font-weight:400}.mini-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid #edf1f6}.mini-row small{color:#677890}.mini-pill{color:#2463eb;background:#eaf1ff;padding:3px 7px;border-radius:4px;font-size:9px}.mini-balance{background:#0e2240;color:white;padding:10px;border-radius:7px;display:flex;flex-direction:column}.mini-balance strong{font-size:23px;line-height:1.1;letter-spacing:-.8px}.mini-balance span{color:#bdd0f4;font-size:9px}.mini-bars{height:8px;display:flex;gap:2px;margin-top:9px;overflow:hidden;border-radius:4px}.mini-bars i:nth-child(1){flex:65;background:#9dbbff}.mini-bars i:nth-child(2){flex:19;background:#f2c14e}.mini-bars i:nth-child(3){flex:10;background:#ee8a3c}.mini-bars i:nth-child(4){flex:6;background:#d9502f}.izde .mini{border-color:#d8e7d9}.izde .mini-pill{background:#e7f2e7;color:#216b49}.product-body{padding:23px 24px 25px;display:flex;flex-direction:column;flex:1}.product-heading{display:flex;align-items:center;gap:11px;margin-bottom:15px}.product-heading small{display:block;color:#6a778a;font-size:10px;text-transform:uppercase;font-weight:700;letter-spacing:.7px;margin-bottom:3px}.product-body p{font-size:14px;margin:0 0 16px}.product-body ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:8px;font-size:13px;color:#43516a}.product-body li{display:flex;align-items:flex-start;gap:7px}.product-body li svg{flex:none;width:16px;height:16px;margin-top:3px;color:#2463eb}.izde .product-body li svg{color:#216b49}.textlink{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:650;font-size:14px;margin-top:auto;align-self:flex-start}.textlink:hover{text-decoration:underline}.izde .textlink{color:var(--green)}.platform{background:var(--navy);color:white;position:relative;overflow:hidden}.platform .wrap{display:grid;grid-template-columns:1fr .9fr;gap:55px;align-items:center}.platform .eyebrow{color:#b6ceff}.platform .eyebrow:before{background:#9dbbff}.platform h2{color:white}.platform p{color:#c0cee1;max-width:550px}.platform .btn{margin-top:22px}.architecture{display:grid;gap:10px}.arch{display:flex;align-items:center;gap:13px;border:1px solid #ffffff28;background:#ffffff08;border-radius:12px;padding:17px}.arch-icon{width:39px;height:39px;flex:none;display:grid;place-items:center;background:#ffffff13;color:#a9c6ff;border-radius:9px}.arch-icon svg{width:23px;height:23px}.arch b{display:block;font-size:15px}.arch small{display:block;color:#b7c6dc;font-size:12px;margin-top:3px}.arch-arrow{height:15px;width:1px;background:#8ca6d1;margin:auto}.approach{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.principle{border-top:2px solid #b8cdf5;padding-top:19px}.principle>span{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:1px}.principle h3{margin:10px 0 8px}.principle p{font-size:15px}.about{background:#f5f8fc;border-top:1px solid var(--line)}.about-grid{display:flex;justify-content:space-between;align-items:center;gap:40px}.about-grid>div{max-width:740px}.about-grid p{font-size:16px}.foot{border-top:1px solid var(--line);padding:27px 0;color:#66748a;font-size:12px}.foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot .brand{font-size:25px;color:var(--navy)}.foot-links{display:flex;gap:16px;flex-wrap:wrap}.foot a:hover{text-decoration:underline}.foot-links a{color:#52627b}
+.signin{margin-right:4px}.agents-card{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;border:1px solid var(--line);border-radius:16px;background:var(--soft);padding:40px}.agents-card p{max-width:520px}.agent-list{display:grid;gap:10px}.arch-light{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px}.arch-light b{display:block;font-size:15px}.arch-light small{display:block;color:var(--muted);font-size:12px;margin-top:2px}.agents-card .product-icon{background:#f1ecff;color:#6a4bd6}
+@media(max-width:800px){.agents-card{grid-template-columns:1fr;padding:26px;gap:22px}}@media(max-width:520px){.nav .signin{display:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes travel{to{stroke-dashoffset:-90}}
+@media(max-width:1050px){.wrap{padding-left:25px;padding-right:25px}.hero-grid{min-height:540px;gap:24px}.node{padding:11px;gap:8px}.node-icon{width:35px;height:35px}.node-icon svg{width:21px;height:21px}.node b{font-size:13px}.node small{font-size:9px}.product-body{padding:20px}.platform .wrap{gap:30px}}
+@media(max-width:800px){.nav{min-height:66px}.nav nav{display:none}.hero-grid{grid-template-columns:1fr;padding-top:44px;padding-bottom:24px;gap:10px;min-height:0}.copy{text-align:center;max-width:650px;margin:auto}.copy>p{margin:0 auto 23px;font-size:16px}.copy .actions,.hero-note{justify-content:center}h1{font-size:clamp(48px,8vw,67px)}.network{max-width:530px;margin:auto}.products{grid-template-columns:1fr}.product{display:grid;grid-template-columns:.8fr 1.1fr}.product-visual{height:100%;min-height:210px}.section{padding-top:54px;padding-bottom:54px}.platform .wrap{grid-template-columns:1fr}.approach{gap:14px}.about-grid{display:block}.about-grid .btn{margin-top:20px}.foot .wrap{justify-content:flex-start}}
+@media(max-width:520px){.wrap{padding-left:17px;padding-right:17px}.brand{font-size:29px}.nav{gap:8px}.nav .btn{font-size:12px;padding:9px 12px}.nav .signin{font-size:12px}.nav .actions{gap:10px}.nav .btn svg{display:none}h1{font-size:45px;letter-spacing:-2.8px}.copy .actions{gap:8px}.copy .btn{padding:12px;font-size:12px}.hero-note{font-size:11px}.network{aspect-ratio:1.05}.node{padding:8px;gap:6px;border-radius:10px}.node b{font-size:11px}.node small{font-size:8px}.node-icon{width:29px;height:29px;border-radius:7px}.node-icon svg{width:18px;height:18px}.node-collect{right:0}.node-izde{right:0}.node-routes,.node-count{left:0}.core{width:32%}.core .brand{font-size:29px}.core small{font-size:8px}.products{gap:14px}.product{display:flex}.product-visual{min-height:0;height:160px}.approach{grid-template-columns:1fr;gap:20px}.section{padding-top:44px;padding-bottom:44px}.foot-links{width:100%}}
+@media(max-width:360px){.node small{display:none}.node{padding:7px}.node-icon{width:26px;height:26px}.core small{font-size:7px}.core .brand{font-size:25px}.network-caption{font-size:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.product:hover,.btn:hover{transform:none}}
 </style>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
 <symbol id="routes" viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><path d="M7 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h8"/></symbol>
 <symbol id="collect" viewBox="0 0 24 24"><path d="M5 5h14M5 12h8M5 19h14"/><circle cx="19" cy="12" r="2"/></symbol>
 <symbol id="count" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M7 8v8m3-8v8m4-8v8m3-8v8"/></symbol>
-<symbol id="connect" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="19" r="2"/><path d="m6 6 4 4m8-4-4 4m-8 8 4-4m8 4-4-4"/></symbol>
-<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3v4m0 10v4M3 12h4m10 0h4M6 6l2.5 2.5m7 7L18 18M6 18l2.5-2.5m7-7L18 6"/></symbol>
 <symbol id="izde" viewBox="0 0 24 24"><path d="M12 3h7L12 21H5Z" fill="currentColor" stroke="none"/></symbol>
 <symbol id="shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM8 12l3 3 5-6"/></symbol>
-<symbol id="book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7"/></symbol>
-<symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3v4m0 10v4M3 12h4m10 0h4M6 6l2.5 2.5m7 7L18 18M6 18l2.5-2.5m7-7L18 6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+<symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
 <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 5a3 3 0 0 1 0 6M18 15a5 5 0 0 1 4 5"/></symbol>
-<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
-<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-<symbol id="truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
 </defs></svg>
-
-<header class="head"><div class="wrap nav">
-<a href="/" class="brand" aria-label="Craylo home">craylo<span>.</span></a>
-<nav aria-label="Main navigation"><a href="#products">Products</a><a href="#agents">AI agents</a><a href="#start">Get started</a><a href="#security">Security</a></nav>
-<div class="actions"><a class="signin" href="https://connect.craylo.app">Sign in</a><a class="btn blue" href="https://connect.craylo.app/signup">Create company account</a></div>
-</div></header>
-
+<header class="head"><div class="wrap nav"><a href="/" class="brand" aria-label="Craylo home">craylo<span>.</span></a><nav aria-label="Main navigation"><a href="#products">Products</a><a href="#agents">AI agents</a><a href="#platform">Platform</a><a href="#about">About</a></nav><div class="actions"><a class="signin" href="https://connect.craylo.app">Sign in</a><a class="btn" href="https://connect.craylo.app/signup">Create company account <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#arrow"/></svg></a></div></div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid">
-<div class="copy">
-<span class="eyebrow">For distributors and wholesalers</span>
-<h1>Run the whole day from <em>one place.</em></h1>
-<p class="lead">Craylo connects to QuickBooks and gives every team the tool it needs: sales sees who owes money, drivers get their stops, the warehouse checks what arrived, and owners get reports without building them.</p>
-<div class="actions">
-<a class="btn blue" href="https://connect.craylo.app/signup">Create company account <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><use href="#arrow"/></svg></a>
-<a class="btn ghost" href="https://collect.craylo.app/workspace?sample=1">Try the sample company</a>
-</div>
-<div class="trust">
-<span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><use href="#check"/></svg>Works with QuickBooks Online</span>
-<span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><use href="#check"/></svg>Web and iPhone</span>
-<span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><use href="#check"/></svg>Built inside a working food distributor</span>
-</div>
-</div>
-<div class="stage" aria-label="Craylo apps with sample data">
-<img class="phone" src="/img/collect-phone.webp" width="468" height="1013" alt="Craylo Collect on iPhone showing $48,915.40 owed by customers (sample data)">
-<div class="float f-eta"><small>Craylo Routes · email to customer</small><b>Your delivery is on the way</b><strong>10:15 – 11:15 AM</strong><p>Stop 3 of 12 · Bayou Fresh Market</p></div>
-<div class="float f-agent"><small>AI agent · monthly report</small><b>Product profit, November</b><p>Feta 8lb sold below cost. Old Tahini 1kg has not sold in 90 days.</p></div>
-<div class="float f-count"><small>Craylo Count · receiving</small><b>18 of 24 lines counted</b><div class="bar"><i></i></div><p style="font-size:12px;margin:8px 0 0"><span class="tag amber">2 to review</span></p></div>
-</div>
+<section class="hero"><div class="wrap hero-grid"><div class="copy"><span class="eyebrow">For distributors and wholesalers</span><h1>Better systems.<br><em>Better business.</em></h1><p>Craylo builds focused applications for distributors and wholesalers. Connect QuickBooks once, then collect faster, plan smarter deliveries, check every incoming shipment and get reports written for you.</p><div class="actions"><a class="btn blue" href="#products">Discover our products <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#arrow"/></svg></a><a class="btn outline" href="https://connect.craylo.app/signup">Create company account</a></div><div class="hero-note"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#shield"/></svg> Built and tested inside a working food distributor.</div></div>
+<div class="network" aria-label="Illustration of Craylo's product portfolio">
+<div class="orbital"></div><div class="orbital second"></div>
+<svg class="network-grid" viewBox="0 0 560 495" fill="none" aria-hidden="true"><defs><linearGradient id="line"><stop stop-color="#a8bfe9"/><stop offset="1" stop-color="#2463eb"/></linearGradient></defs><path d="M280 247Q170 215 105 100M280 247Q390 215 455 100M280 247Q170 280 105 400" stroke="#9fb8e5" stroke-width="1.5"/><path d="M280 247Q390 280 455 400" stroke="#a1c5ae" stroke-width="1.5"/><path class="flow" d="M105 100Q170 215 280 247" stroke="url(#line)" stroke-width="3"/><path class="flow f2" d="M280 247Q390 215 455 100" stroke="#2463eb" stroke-width="3"/><path class="flow f3" d="M280 247Q390 280 455 400" stroke="#27865b" stroke-width="3"/><path class="flow f4" d="M105 400Q170 280 280 247" stroke="#2463eb" stroke-width="3"/></svg>
+<div class="core"><span class="brand">craylo<span>.</span></span><small>PRODUCT FAMILY</small></div>
+<a class="node node-routes" href="https://routes.craylo.app"><span class="node-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#routes"/></svg></span><div><b>Craylo Routes</b><small>Delivery operations</small></div></a>
+<a class="node node-collect" href="https://collect.craylo.app"><span class="node-icon"><svg fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><use href="#collect"/></svg></span><div><b>Craylo Collect</b><small>Accounts receivable</small></div></a>
+<a class="node node-count" href="https://count.craylo.app"><span class="node-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#count"/></svg></span><div><b>Craylo Count</b><small>Warehouse receiving</small></div></a>
+<a class="node node-izde" href="https://izde-app.vercel.app"><span class="node-icon"><svg fill="none" aria-hidden="true"><use href="#izde"/></svg></span><div><b>Izde</b><small>Supplier intelligence</small></div></a>
+<div class="network-caption">Product family illustration · Explore each application</div></div></div></section>
+<section id="products" class="wrap section"><div class="intro"><span class="eyebrow">Our products</span><h2>One company. Purpose-built applications.</h2><p>Each product focuses on a distinct business problem, with a practical design for the teams that use it.</p></div>
+<div class="products">
+<article class="product collect"><div class="product-visual"><div class="mini" aria-label="Illustrative receivables dashboard with fictional values"><div class="mini-title">Receivables overview <span>Sample data</span></div><div class="mini-balance"><span>Outstanding receivables</span><strong>$128,450</strong></div><div class="mini-bars"><i></i><i></i><i></i><i></i></div><div class="mini-row" style="border:0"><b>Customer statements</b><small>PDF reports</small></div></div></div><div class="product-body"><div class="product-heading"><span class="product-icon"><svg fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><use href="#collect"/></svg></span><div><small>Accounts receivable</small><h3>Craylo Collect</h3></div></div><p>Help sales and accounting teams see who owes money, send invoices and statements, and follow up on time. On the web and iPhone.</p><ul><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Open invoices and overdue balances, live from QuickBooks</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Statements, invoice PDFs and all open invoices in one PDF</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Email invoices to customers and get phone reminders</li></ul><a class="textlink" href="https://collect.craylo.app">Explore Collect <svg fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article class="product routes"><div class="product-visual"><div class="mini" aria-label="Illustrative delivery route with fictional stops"><div class="mini-title">Today's delivery plan <span>Sample route</span></div><svg viewBox="0 0 240 90" role="img" aria-label="Five example stops" style="display:block;width:100%;border-radius:6px;background:#eaf0eb"><path d="M10 22H230M10 48H230M10 72H230M42 0V90M88 0V90M150 0V90M198 0V90" stroke="#fff" stroke-width="7"/><path d="M42 72V48H88V22H150V48H198V72" fill="none" stroke="#2463eb" stroke-width="4" stroke-linejoin="round"/><g fill="#157347" stroke="#fff" stroke-width="1.5"><circle cx="42" cy="72" r="7"/><circle cx="88" cy="48" r="7"/><circle cx="88" cy="22" r="7"/></g><g fill="#2463eb" stroke="#fff" stroke-width="1.5"><circle cx="150" cy="22" r="7"/><circle cx="198" cy="72" r="7"/></g></svg><div class="mini-row" style="border:0"><b>3 of 5 stops completed</b><span class="mini-pill">Daily trip</span></div></div></div><div class="product-body"><div class="product-heading"><span class="product-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#routes"/></svg></span><div><small>Delivery operations</small><h3>Craylo Routes</h3></div></div><p>Plan daily trips from saved routes, put stops in the best road order and tell customers when their delivery is coming.</p><ul><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Reusable routes and best stop order by road drive time</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Driver phone app with directions and Google Maps</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> "On the way" emails with an arrival time for each customer</li></ul><a class="textlink" href="https://routes.craylo.app">Explore Routes <svg fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article class="product count"><div class="product-visual"><div class="mini" aria-label="Illustrative receiving checklist with fictional counts"><div class="mini-title">Receiving progress <span>Sample data</span></div><div class="mini-row" style="border:0"><span>Counted lines</span><b>18 / 24</b></div><div style="height:7px;border-radius:5px;background:#e5edf9;overflow:hidden;margin:3px 0 10px"><div style="width:75%;height:100%;background:#2463eb;border-radius:5px"></div></div><div class="mini-row"><b>Barcode matched</b><span style="color:#157347">✓ Identified</span></div><div class="mini-row"><b>Discrepancies</b><span class="mini-pill">2 to review</span></div></div></div><div class="product-body"><div class="product-heading"><span class="product-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#count"/></svg></span><div><small>Warehouse receiving</small><h3>Craylo Count</h3></div></div><p>Turn supplier packing slips into receiving checklists. Scan products, count deliveries and catch discrepancies before approval.</p><ul><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Packing slips and receiving checklists</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Barcode scanning and case or unit counts</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Discrepancy review and approved reports</li></ul><a class="textlink" href="https://count.craylo.app">Explore Count <svg fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article class="product izde"><div class="product-visual"><div class="mini" aria-label="Illustrative supplier catalog workflow"><div class="mini-title">Supplier catalog <span>Illustration</span></div><div class="mini-row"><b>Original document</b><span class="mini-pill">Received</span></div><div class="mini-row"><b>Izde Standard</b><small>Normalize</small></div><div class="mini-row"><b>Izde Intelligence</b><small>Compare</small></div></div></div><div class="product-body"><div class="product-heading"><span class="product-icon"><svg fill="none" aria-hidden="true"><use href="#izde"/></svg></span><div><small>Supplier intelligence · Early access</small><h3>Izde</h3></div></div><p>Organize supplier offers, standardize catalogs and identify potential purchasing opportunities.</p><ul><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Supplier applications and catalogs</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Standardized product data</li><li><svg fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#check"/></svg> Product and landed-cost comparison</li></ul><a class="textlink" href="https://izde-app.vercel.app">Explore Izde <svg fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
 </div></section>
-
-<section class="strip" aria-label="Highlights"><div class="wrap">
-<div><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><use href="#book"/></svg><p><b>QuickBooks connected</b><span>Customers, invoices and products stay in sync.</span></p></div>
-<div><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><use href="#users"/></svg><p><b>One login for the team</b><span>Sales, drivers, warehouse and admins.</span></p></div>
-<div><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><use href="#phone"/></svg><p><b>On the phone</b><span>Balances, reminders and stops on the go.</span></p></div>
-<div><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><use href="#spark"/></svg><p><b>AI that shows its work</b><span>Reports checked against your own data.</span></p></div>
-</div></section>
-
-<section class="wrap section" aria-labelledby="pain-h">
-<div class="intro center"><span class="eyebrow">Why we built it</span><h2 id="pain-h">The everyday problems, solved.</h2><p>Craylo started inside a food distributor in Houston. Every app fixes something that used to take hours each week.</p></div>
-<div class="pains">
-<div class="pain"><div class="was">Printing aging reports and calling around</div><div class="now">Sales opens the app and sees who to call first.</div><span class="app">Craylo Collect</span></div>
-<div class="pain"><div class="was">Customers calling: "When is my order coming?"</div><div class="now">They get an arrival time by email when the truck leaves.</div><span class="app">Craylo Routes</span></div>
-<div class="pain"><div class="was">Checking deliveries on paper packing slips</div><div class="now">Scan, count and flag what is missing or damaged.</div><span class="app">Craylo Count</span></div>
-<div class="pain"><div class="was">Exporting spreadsheets to find profit</div><div class="now">An agent sends the monthly profit report for you.</div><span class="app">AI agents</span></div>
-</div>
-</section>
-
-<section id="products" class="wrap section" style="padding-top:20px" aria-labelledby="prod-h">
-<div class="intro"><span class="eyebrow">Products</span><h2 id="prod-h">Four apps. One company account.</h2><p>Turn on only the apps you need. Everyone signs in once and sees only what their role allows.</p></div>
-
-<article class="prod">
-<div class="p-copy">
-<div class="p-label"><span class="p-icon"><svg fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><use href="#collect"/></svg></span><div><small>Collections · web and iPhone</small><h3>Craylo Collect</h3></div></div>
-<p>Know who owes you, how late it is, and who to call first. Built for sales managers and accounting.</p>
-<ul class="list">
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Open invoices and overdue balances by customer, live from QuickBooks</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Customer statements and invoice PDFs, or all open invoices in one PDF</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Email invoices to the customer straight from Craylo</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Follow-up reminders on your phone so no customer is forgotten</li>
-</ul>
-<a class="textlink" href="https://collect.craylo.app/workspace?sample=1">See the sample <svg fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><use href="#arrow"/></svg></a>
-</div>
-<div class="p-visual collect-vis">
-<img class="ph" src="/img/collect-phone.webp" width="468" height="1013" alt="Collect overview: customers owe $48,915.40, aging bar and who to call first (sample data)" loading="lazy">
-<div class="cards">
-<div class="mini"><small>Reminder · today</small><b>Call El Sol Taqueria</b><br><span class="tag amber">$6,425.00 · 96 days</span></div>
-<div class="mini"><small>Email sent to customer</small><b>4 open invoices · 1 PDF</b><br><span class="tag">Delivered</span></div>
-<div class="mini"><small>Statement</small><b>Harbor Street Deli</b><br><span class="tag blue">PDF ready</span></div>
-</div>
-</div>
-</article>
-
-<article class="prod flip">
-<div class="p-copy">
-<div class="p-label"><span class="p-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><use href="#routes"/></svg></span><div><small>Deliveries · web and driver phone</small><h3>Craylo Routes</h3></div></div>
-<p>Plan the day's trucks in minutes and keep customers informed without a single phone call.</p>
-<ul class="list">
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Saved weekly routes become daily trips with one click</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Best stop order by real road drive time</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Drivers get their stops, directions and Google Maps on the phone</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>"On the way" emails with an arrival window when the trip starts</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Open invoices shown at each stop, plus full trip history</li>
-</ul>
-<a class="textlink" href="https://routes.craylo.app">Open Routes <svg fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><use href="#arrow"/></svg></a>
-</div>
-<div class="p-visual routes-vis">
-<img class="shot" src="/img/routes-trip.webp" width="1100" height="627" alt="Routes trip in progress: 4 stops, map and delivered buttons (sample data)" loading="lazy">
-<div class="mini"><small>Email to Bayou Fresh Market</small><b>Your delivery is on the way</b><strong>10:15 – 11:15 AM</strong><small>You are stop 3 of 12</small></div>
-</div>
-</article>
-
-<article class="prod">
-<div class="p-copy">
-<div class="p-label"><span class="p-icon" style="background:#e4f1e7;color:var(--green)"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#count"/></svg></span><div><small>Warehouse receiving</small><h3>Craylo Count</h3></div></div>
-<p>Check every delivery from your suppliers before you pay for it.</p>
-<ul class="list">
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="color:var(--green)"><use href="#check"/></svg>Turn supplier packing slips into receiving checklists</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="color:var(--green)"><use href="#check"/></svg>Scan barcodes and count by case or unit</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="color:var(--green)"><use href="#check"/></svg>Flag missing, extra or damaged items, then approve</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="color:var(--green)"><use href="#check"/></svg>Receiving reports and history for every shipment</li>
-</ul>
-<a class="textlink" href="https://count.craylo.app" style="color:var(--green)">Open Count <svg fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><use href="#arrow"/></svg></a>
-</div>
-<div class="p-visual green">
-<div class="count-card" aria-label="Sample receiving checklist">
-<div style="display:flex;justify-content:space-between;align-items:center"><div><small style="color:#6b7a91;font-size:12px">Packing slip · Gulf Coast Produce</small><div style="font-weight:700;font-size:17px">Receiving checklist</div></div><span class="tag">Scanning</span></div>
-<div class="bar" style="margin:14px 0 6px"><i></i></div><small style="color:#6b7a91;font-size:12px">18 of 24 lines counted</small>
-<div style="margin-top:12px">
-<div class="row"><span>Feta 8lb · case</span><b>12 / 12</b></div>
-<div class="row"><span>Olive Oil 3L · case</span><span class="tag amber">10 / 12 · short 2</span></div>
-<div class="row"><span>Kataifi 16oz · unit</span><b>48 / 48</b></div>
-<div class="row"><span>Tahini 1kg · case</span><span class="tag amber">1 damaged</span></div>
-</div></div>
-</div>
-</article>
-
-<article class="prod flip">
-<div class="p-copy">
-<div class="p-label"><span class="p-icon" style="background:var(--navy);color:#9dbbff"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#connect"/></svg></span><div><small>The hub</small><h3>Craylo Connect</h3></div></div>
-<p>Your company account. Connect QuickBooks once, add your team, and choose who uses which app.</p>
-<ul class="list">
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Create your company account yourself in a few minutes</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>One QuickBooks connection shared by every app</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Invite people and give roles: sales manager, driver, warehouse, admin</li>
-</ul>
-<a class="textlink" href="https://connect.craylo.app/signup">Create company account <svg fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><use href="#arrow"/></svg></a>
-</div>
-<div class="p-visual">
-<div class="connect-vis" aria-label="Sample company hub">
-<div class="hub"><div><small>Company</small><b>Lakeside Food Distributors</b></div><span class="tag">QuickBooks connected</span></div>
-<div class="apps">
-<div class="mini"><b>Collect</b><span class="tag blue">6 people</span></div>
-<div class="mini"><b>Routes</b><span class="tag blue">4 drivers</span></div>
-<div class="mini"><b>Count</b><span class="tag blue">3 people</span></div>
-<div class="mini"><b>AI agents</b><span class="tag blue">Admins</span></div>
-</div>
-<div class="mini" style="display:flex;justify-content:space-between;align-items:center"><span><small>New team member</small><b>alex@example.com</b></span><span class="tag amber">Sales manager</span></div>
-</div>
-</div>
-</article>
-</section>
-
-<section id="agents" class="dark section" aria-labelledby="ag-h"><div class="wrap agents">
-<div>
-<span class="eyebrow">AI agents</span><h2 id="ag-h">Agents do the busywork. <br>You decide.<span class="badge">Early access</span></h2>
-<p style="font-size:18px;margin-bottom:22px">Craylo agents read your QuickBooks data on a schedule and send clear reports to the right people. Each one is switched on per company, and you stay in control.</p>
-<div class="agent-names"><span>Product profit &amp; dead stock</span><span>Monday overdue report</span><span>Thursday collected report</span></div>
-<ul class="list">
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Every number in a summary is checked against your data</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Nothing goes to customers without your approval</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Turn each agent on or off, set limits, or pause all at once</li>
-</ul>
-</div>
-<img class="shot" src="/img/agent-report.webp" width="1200" height="858" alt="Product profit and dead stock report written by an agent, with revenue, profit and margin per product (sample data)" loading="lazy">
-</div></section>
-
-<section id="start" class="wrap section" aria-labelledby="st-h">
-<div class="intro"><span class="eyebrow">Get started</span><h2 id="st-h">Getting started is simple.</h2><p>No install and no data entry. Craylo reads what is already in QuickBooks.</p></div>
-<div class="steps">
-<div class="step"><span>STEP 1</span><h3>Create your company</h3><p>Sign up at Craylo Connect with your company name and email.</p></div>
-<div class="step"><span>STEP 2</span><h3>Connect QuickBooks</h3><p>Customers, invoices and products come in automatically.</p></div>
-<div class="step"><span>STEP 3</span><h3>Invite your team</h3><p>Give each person a role. They sign in on the web or the phone.</p></div>
-</div>
-</section>
-
-<section id="security" class="soft section" aria-labelledby="sec-h"><div class="wrap">
-<div class="intro"><span class="eyebrow">Security</span><h2 id="sec-h">Your data stays yours.</h2></div>
-<div class="trustgrid">
-<div class="tcard"><svg fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><use href="#lock"/></svg><b>QuickBooks keys stay in Connect</b><p>Apps never hold your accounting login. They ask Connect for only what they need.</p></div>
-<div class="tcard"><svg fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><use href="#users"/></svg><b>Roles for every app</b><p>Drivers see only their own trips. Sales sees balances. Admins see everything.</p></div>
-<div class="tcard"><svg fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><use href="#shield"/></svg><b>Each company is separate</b><p>People only ever see the companies they belong to.</p></div>
-<div class="tcard"><svg fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><use href="#eye"/></svg><b>Everything is logged</b><p>Agent runs and approvals are recorded, so you can see what happened and when.</p></div>
-</div>
-</div></section>
-
-<section id="about" class="wrap section" aria-labelledby="ab-h">
-<div class="story">
-<div><span class="eyebrow">About Craylo</span><h2 id="ab-h">Built by people who run deliveries.</h2><p style="font-size:17px">Craylo is an independent software company from Houston, Texas. Every app was built and tested inside a working food distributor, with real sales managers, drivers and warehouse staff. Food is where we started. Any distributor or wholesaler can use it.</p>
-<div class="more"><span class="p-icon"><svg fill="none" aria-hidden="true"><use href="#izde"/></svg></span><p><b>Also from Craylo: Izde.</b> Compare supplier catalogs and landed costs. Early access. <a class="textlink" style="font-size:14px" href="https://izde-app.vercel.app">Learn more</a></p></div>
-</div>
-<div class="tcard" style="padding:28px"><b style="margin-top:0;font-size:18px">Where things stand</b>
-<ul class="list" style="margin:14px 0 0"><li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Live today: Connect, Collect, Routes and Count</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Collect on the web and iPhone</li>
-<li><svg fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><use href="#check"/></svg>Early access: AI agents and Izde</li></ul></div>
-</div>
-</section>
-
-<section class="wrap" style="padding-bottom:92px">
-<div class="cta">
-<div><h2>See it with your own data.</h2><p>Create your company account, connect QuickBooks, and invite one person to try it.</p></div>
-<div class="actions"><a class="btn blue" href="https://connect.craylo.app/signup">Create company account <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><use href="#arrow"/></svg></a><a class="btn ghost" href="https://collect.craylo.app/workspace?sample=1">Try the sample</a></div>
-</div>
-</section>
-</main>
-
-<footer class="foot"><div class="wrap">
-<a href="/" class="brand" aria-label="Craylo home">craylo<span>.</span></a>
-<span>© 2026 Craylo · Houston, Texas · Software for distributors and wholesalers</span>
-<div class="foot-links"><a href="https://connect.craylo.app">Sign in</a><a href="https://collect.craylo.app">Collect</a><a href="https://routes.craylo.app">Routes</a><a href="https://count.craylo.app">Count</a><a href="https://izde-app.vercel.app">Izde</a></div>
-</div></footer>
+<section id="agents" class="wrap section" style="padding-top:0"><div class="agents-card"><div><span class="eyebrow">AI agents · Early access</span><h2>Agents do the busywork. You decide.</h2><p>Craylo agents read your QuickBooks data on a schedule and send clear reports to the right people. Every number in a summary is checked against your data, nothing goes to customers without your approval, and each agent can be turned on, off or paused per company.</p></div><div class="agent-list"><div class="arch-light"><span class="product-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#spark"/></svg></span><div><b>Product profit &amp; dead stock</b><small>Monthly · margin per product, items sold below cost, stock that is not moving</small></div></div><div class="arch-light"><span class="product-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#spark"/></svg></span><div><b>Overdue report</b><small>Every Monday · who owes what, sent to admins</small></div></div><div class="arch-light"><span class="product-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><use href="#spark"/></svg></span><div><b>Collected report</b><small>Every Thursday · what came in this week</small></div></div></div></div></section>
+<section id="platform" class="platform section"><div class="wrap"><div><span class="eyebrow">The Craylo platform</span><h2>Connected where it matters. Focused where it counts.</h2><p>Craylo Connect is your company account. Create it yourself, connect QuickBooks once, invite your team and give each person a role. Collect, Routes, Count and AI agents all use the same account. Count also works with supplier documents without QuickBooks.</p><a class="btn blue" href="https://connect.craylo.app/signup">Create company account <svg fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#arrow"/></svg></a></div><div class="architecture"><div class="arch"><span class="arch-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><use href="#database"/></svg></span><div><b>Business data</b><small>Authorized QuickBooks data and supplier documents</small></div></div><div class="arch-arrow"></div><div class="arch"><span class="arch-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><use href="#shield"/></svg></span><div><b>Shared infrastructure</b><small>Company identity and authorized access</small></div></div><div class="arch-arrow"></div><div class="arch"><span class="arch-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><use href="#users"/></svg></span><div><b>Collect, Routes, Count &amp; AI agents</b><small>Receivables, deliveries, receiving and reports for authorized teams</small></div></div></div></div></section>
+<section id="approach" class="wrap section"><div class="intro"><span class="eyebrow">How we build</span><h2>Start with the problem.</h2><p>Useful software comes from understanding what businesses actually need.</p></div><div class="approach"><article class="principle"><span>01 / UNDERSTAND</span><h3>Real workflows.</h3><p>Learn how businesses operate and identify the friction that matters.</p></article><article class="principle"><span>02 / BUILD</span><h3>Focused solutions.</h3><p>Create intuitive applications and practical automation, without unnecessary complexity.</p></article><article class="principle"><span>03 / IMPROVE</span><h3>Keep learning.</h3><p>Refine products through real-world feedback, reliability and measurable outcomes.</p></article></div></section>
+<section id="about" class="about section"><div class="wrap about-grid"><div><span class="eyebrow">About Craylo</span><h2>Technology with a purpose.</h2><p>Craylo is an independent technology company building software for distributors and wholesalers, starting with food. Every app is built and tested inside a working food distributor. Our vision is to make daily operations simpler, decisions clearer and organizations more effective, one useful product at a time.</p></div><a class="btn" href="https://connect.craylo.app/signup">Create company account <svg fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#arrow"/></svg></a></div></section>
+</main><footer class="foot"><div class="wrap"><a href="/" class="brand" aria-label="Craylo home">craylo<span>.</span></a><span>© 2026 Craylo · Software for distributors and wholesalers</span><div class="foot-links"><a href="https://connect.craylo.app">Sign in</a><a href="https://collect.craylo.app">Collect</a><a href="https://routes.craylo.app">Routes</a><a href="https://count.craylo.app">Count</a><a href="https://izde-app.vercel.app">Izde</a></div></div></footer>
 </body></html>
