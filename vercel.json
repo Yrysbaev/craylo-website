@@ -1,0 +1,21 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/privacy", "destination": "https://connect.craylo.app/privacy", "permanent": false },
+    { "source": "/terms", "destination": "https://connect.craylo.app/terms", "permanent": false },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/support", "destination": "/?topic=support#contact", "permanent": false },
+    { "source": "/signup", "destination": "https://connect.craylo.app/signup", "permanent": false },
+    { "source": "/login", "destination": "https://connect.craylo.app/login", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    }
+  ]
+}
