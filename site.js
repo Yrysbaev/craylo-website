@@ -13,7 +13,6 @@
   function choose(t) { if (t && [].some.call(topic.options, function (o) { return o.value === t; })) topic.value = t; }
   // craylo.app/?topic=izde#contact, used by the landing pages of the apps.
   choose(new URLSearchParams(location.search).get('topic'));
-  document.querySelectorAll('[data-topic]').forEach(function (a) { a.addEventListener('click', function () { choose(a.dataset.topic); }); });
 
   function say(text, ok, mail) {
     status.hidden = false; status.className = 'form-status' + (ok ? ' ok' : ''); status.textContent = text;
